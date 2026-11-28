@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnggaranKita — Anggaran Rumah Tangga</title>
+<meta name="description" content="AnggaranKita: perencana anggaran bulanan, catatan transaksi, dan target tabungan untuk rumah tangga Indonesia. Berjalan luring, tanpa akun.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1><span class="leaf">Anggaran</span>Kita</h1>
+      <p>Anggaran rumah tangga yang rapi, tanpa ribet.</p>
+    </div>
+    <nav class="main" aria-label="Navigasi utama">
+      <a href="#/" data-route="dasbor">Dasbor</a>
+      <a href="#/perencana" data-route="perencana">Perencana Anggaran</a>
+      <a href="#/transaksi" data-route="transaksi">Catatan Transaksi</a>
+      <a href="#/tabungan" data-route="tabungan">Target Tabungan</a>
+      <a href="#/panduan" data-route="panduan">Panduan &amp; Harga Acuan</a>
+    </nav>
+  </div>
+</header>
+<main id="app" aria-live="polite">
+  <noscript><p>AnggaranKita membutuhkan JavaScript untuk menghitung anggaran, menggambar grafik, dan menyimpan perubahan Anda.</p></noscript>
+</main>
+<footer class="site">
+  <p>AnggaranKita — situs statis yang berjalan luring dari berkasnya sendiri. Data contoh adalah keluarga fiktif di Jakarta; semua angka bisa diubah dan tersimpan di peramban Anda sendiri, tidak dikirim ke mana pun.</p>
+  <p><a href="#/">Dasbor</a> · <a href="#/perencana">Perencana Anggaran</a> · <a href="#/transaksi">Catatan Transaksi</a> · <a href="#/tabungan">Target Tabungan</a> · <a href="#/panduan">Panduan &amp; Harga Acuan</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
